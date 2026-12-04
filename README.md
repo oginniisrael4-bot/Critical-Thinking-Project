@@ -1,6 +1,6 @@
 # Critical Thinking Project: Source Code Management for a Distributed Development Team
 
-**Prepared by:** Israel Oginni (Senior DevOps Engineer)  
+**Prepared by:** Israel Oginni 
 **Target Audience:** Engineering Leadership & Development Team  
 
 ---
